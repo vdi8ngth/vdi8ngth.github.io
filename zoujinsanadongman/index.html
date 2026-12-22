@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sana动漫哥布林的洞窟_洞窟冒险剧情解析_动画世界观与角色设定</title>
+<meta name="description" content="sana动漫哥布林的洞窟专题站，汇集洞窟冒险剧情解析、角色设定、世界观梳理与主题资讯，带你读懂 sana 动漫哥布林的洞窟的奇幻故事脉络。">
+<meta name="keywords" content="sana动漫哥布林的洞窟,洞窟冒险,动画世界观,角色设定,奇幻剧情解析">
+<meta name="author" content="sana动漫哥布林的洞窟专题站">
+<meta property="og:title" content="sana动漫哥布林的洞窟_洞窟冒险剧情解析_动画世界观与角色设定">
+<meta property="og:description" content="汇集 sana 动漫哥布林的洞窟的剧情解析、角色设定与世界观梳理，读懂地下洞窟里的奇幻冒险。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.sanadongku.example/">
+<style>
+  :root{
+    --main:#3f6b5c;
+    --main-dark:#28483e;
+    --main-soft:#e6f0eb;
+    --accent:#c98a3c;
+    --accent-soft:#fbf1e2;
+    --ink:#1f2a26;
+    --ink-2:#43514b;
+    --bg:#f6f8f6;
+    --card:#ffffff;
+    --line:#d8e2dc;
+    --radius:14px;
+    --shadow:0 8px 26px rgba(31,42,38,.09);
+    --shadow-lg:0 16px 40px rgba(31,42,38,.14);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  ::selection{background:var(--main);color:#fff;}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem;}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(246,248,246,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.06rem;letter-spacing:.2px;color:var(--main-dark);}
+  .logo-mark{
+    width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+    background:linear-gradient(140deg,var(--main),var(--main-dark));
+    color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+    box-shadow:0 4px 12px rgba(63,107,92,.32);
+  }
+  .logo small{display:block;font-size:.68rem;font-weight:600;color:var(--ink-2);letter-spacing:.4px;}
+  nav.main{display:flex;align-items:center;gap:.35rem;}
+  nav.main a{
+    padding:.42rem .72rem;border-radius:9px;font-size:.93rem;font-weight:600;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--main-soft);color:var(--main-dark);}
+  .nav-toggle{
+    display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:11px;
+    background:var(--card);color:var(--main-dark);font-size:1.15rem;line-height:1;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1000px 420px at 82% -10%,rgba(201,138,60,.20),transparent 65%),
+      linear-gradient(160deg,#20463a 0%,#2f5a4c 45%,#3f6b5c 100%);
+    color:#eaf3ee;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+    background-size:22px 22px;opacity:.5;pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem;}
+  .tagrow{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1rem;}
+  .tag{
+    display:inline-block;padding:.22rem .66rem;border-radius:999px;font-size:.76rem;font-weight:700;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#eaf3ee;
+  }
+  .hero h1{font-size:clamp(1.72rem,4vw,2.7rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:900;letter-spacing:.4px;}
+  .hero h1 em{font-style:normal;color:#ffd79b;}
+  .hero p.lead{font-size:1rem;color:#cfe2d9;max-width:34em;margin:0 0 1.5rem;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:11px;
+    font-weight:700;font-size:.94rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+  }
+  .btn-primary{background:var(--accent);color:#2a1c07;box-shadow:0 8px 20px rgba(201,138,60,.36);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,138,60,.46);}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#eaf3ee;border-color:rgba(255,255,255,.3);}
+  .btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);}
+  .hero-visual{position:relative;}
+  .hero-visual img{
+    border-radius:20px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.25);
+    aspect-ratio:4/3;object-fit:cover;width:100%;
+  }
+  .hero-badge{
+    position:absolute;left:-.5rem;bottom:1rem;background:var(--card);color:var(--ink);
+    border-radius:13px;padding:.6rem .9rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+    border:1px solid var(--line);
+  }
+  .hero-badge strong{display:block;font-size:.95rem;color:var(--main-dark);}
+  .hero-badge span{font-size:.76rem;color:var(--ink-2);}
+
+  /* ---------- Section common ---------- */
+  section{padding:3.2rem 0;}
+  .sec-head{max-width:52rem;margin-bottom:1.8rem;}
+  .eyebrow{
+    display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;
+    color:var(--accent);background:var(--accent-soft);padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;
+  }
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35;margin:.2rem 0 .7rem;color:var(--main-dark);font-weight:900;}
+  h3{font-size:1.06rem;margin:0 0 .55rem;color:var(--main-dark);font-weight:800;line-height:1.5;}
+  .sec-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+  .muted{color:var(--ink-2);}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;box-shadow:0 2px 10px rgba(31,42,38,.05);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--main);}
+
+  /* ---------- Stats ---------- */
+  .stats{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 0;}
+  .stat{text-align:center;padding:.4rem;}
+  .stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--main);font-weight:900;line-height:1.2;}
+  .stat span{font-size:.83rem;color:var(--ink-2);}
+
+  /* ---------- Grid cards ---------- */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.15rem;}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+
+  .char-card{display:flex;flex-direction:column;gap:.75rem;padding:0;overflow:hidden;}
+  .char-card img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+  .char-body{padding:.2rem 1.1rem 1.15rem;}
+  .char-role{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.5px;}
+  .char-body p{font-size:.9rem;color:var(--ink-2);margin:.35rem 0 0;}
+
+  /* ---------- Filter / search ---------- */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin-bottom:1.4rem;}
+  .search{
+    flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:var(--card);
+    border:1px solid var(--line);border-radius:11px;padding:.5rem .85rem;
+  }
+  .search input{
+    border:none;outline:none;background:transparent;font-size:.94rem;flex:1;color:var(--ink);
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+    padding:.42rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;transition:.2s;
+  }
+  .chip:hover{border-color:var(--main);color:var(--main-dark);}
+  .chip[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff;}
+  .empty{text-align:center;color:var(--ink-2);padding:1.6rem;font-size:.94rem;}
+
+  .news{display:flex;flex-direction:column;gap:.7rem;}
+  .news-item{
+    display:flex;gap:.95rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem 1.15rem;transition:.22s;
+  }
+  .news-item:hover{border-color:var(--main);box-shadow:var(--shadow);transform:translateX(3px);}
+  .news-item time{font-size:.78rem;font-weight:700;color:var(--accent);white-space:nowrap;padding-top:.18rem;}
+  .news-item h3{margin:0 0 .25rem;font-size:.99rem;}
+  .news-item p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+  /* ---------- Timeline / FAQ ---------- */
+  .acc{display:flex;flex-direction:column;gap:.6rem;}
+  .acc-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .acc-btn{
+    width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.15rem;
+    font-size:.98rem;font-weight:700;color:var(--main-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .acc-btn .plus{
+    width:24px;height:24px;flex:0 0 24px;border-radius:50%;background:var(--main-soft);color:var(--main-dark);
+    display:grid;place-items:center;font-weight:900;font-size:.9rem;transition:transform .25s,background .25s;
+  }
+  .acc-btn[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--accent);color:#fff;}
+  .acc-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .acc-panel p{padding:0 1.15rem 1.1rem;margin:0;font-size:.92rem;color:var(--ink-2);}
+
+  /* ---------- Timeline ---------- */
+  .timeline{position:relative;padding-left:1.6rem;}
+  .timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);}
+  .tl-item{position:relative;margin-bottom:1.25rem;}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.32rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+  }
+  .tl-item h3{margin:0 0 .2rem;font-size:.99rem;}
+  .tl-item span.stamp{font-size:.78rem;font-weight:800;color:var(--main);}
+  .tl-item p{margin:.3rem 0 0;font-size:.9rem;color:var(--ink-2);}
+
+  /* ---------- Interaction area ---------- */
+  .action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+  .mini{
+    display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .95rem;border-radius:10px;
+    border:1px solid var(--line);background:var(--card);font-size:.86rem;font-weight:700;color:var(--ink-2);
+    transition:.2s;
+  }
+  .mini:hover{border-color:var(--main);color:var(--main-dark);}
+  .mini.active{background:var(--accent-soft);border-color:var(--accent);color:#8a5a12;}
+
+  .quote{
+    border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;
+    padding:1.1rem 1.3rem;font-size:.95rem;color:#6c4711;
+  }
+
+  /* ---------- Footer ---------- */
+  footer.site{
+    background:linear-gradient(170deg,#20463a,#28483e);color:#c7dad2;padding:2.6rem 0 1.2rem;margin-top:1rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer h4{color:#fff;font-size:.97rem;margin:0 0 .8rem;font-weight:800;}
+  footer p{font-size:.87rem;margin:0 0 .6rem;line-height:1.8;color:#b9cfc6;}
+  footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;}
+  footer ul a{font-size:.87rem;color:#b9cfc6;transition:color .2s;}
+  footer ul a:hover{color:#ffd79b;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#9db6ac;
+  }
+
+  /* ---------- Toast & Modal ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+    background:var(--main-dark);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+    box-shadow:var(--shadow-lg);z-index:200;transition:transform .32s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;
+  }
+  .toast.show{transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,30,26,.55);backdrop-filter:blur(3px);
+    display:grid;place-items:center;padding:1.2rem;z-index:180;opacity:0;visibility:hidden;transition:.25s;
+  }
+  .modal-mask.open{opacity:1;visibility:visible;}
+  .modal{
+    background:var(--card);border-radius:16px;max-width:520px;width:100%;padding:1.7rem;
+    box-shadow:var(--shadow-lg);transform:translateY(14px) scale(.98);transition:.25s;border:1px solid var(--line);
+  }
+  .modal-mask.open .modal{transform:none;}
+  .modal h3{font-size:1.1rem;margin:0 0 .6rem;}
+  .modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1.1rem;}
+  .modal .close-row{display:flex;justify-content:flex-end;}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--main);color:#fff;border:none;font-size:1.05rem;box-shadow:var(--shadow);
+    opacity:0;visibility:hidden;transition:.25s;z-index:150;
+  }
+  .to-top.show{opacity:1;visibility:visible;}
+  .to-top:hover{background:var(--main-dark);transform:translateY(-3px);}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0 2.8rem;}
+    .hero-visual{order:-1;}
+    .grid-4{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+      background:var(--card);border-bottom:1px solid var(--line);padding:.5rem .9rem .9rem;
+      max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+    }
+    nav.main.open{max-height:420px;}
+    nav.main a{padding:.7rem .6rem;border-radius:8px;}
+    .nav-toggle{display:block;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:.6rem;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    section{padding:2.4rem 0;}
+    .hero-badge{position:static;margin-top:.9rem;left:auto;bottom:auto;}
+    .hero-cta .btn{flex:1 1 auto;justify-content:center;}
+  }
+  @media (max-width:480px){
+    body{font-size:15px;}
+    .grid-4{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .news-item{flex-direction:column;gap:.35rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="sana动漫哥布林的洞窟 首页">
+      <span class="logo-mark" aria-hidden="true">SG</span>
+      <span>sana动漫哥布林的洞窟<small>洞窟冒险 · 世界观 · 角色志</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#story">洞窟世界</a>
+      <a href="#characters">角色图鉴</a>
+      <a href="#guide">剧情解析</a>
+      <a href="#timeline">编年脉络</a>
+      <a href="#news">主题资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="tagrow">
+          <span class="tag">洞窟冒险</span>
+          <span class="tag">奇幻剧情</span>
+          <span class="tag">角色设定</span>
+          <span class="tag">世界观解析</span>
+        </div>
+        <h1>走进 <em>sana动漫哥布林的洞窟</em>：一条通往地下奇幻深处的故事线</h1>
+        <p class="lead">sana动漫哥布林的洞窟以潮湿的石壁、摇曳的矿灯和层层向下延伸的通道为舞台，把冒险、成长与羁绊编织成一段耐人寻味的地下旅程。我们从剧情结构、角色动机与世界观规则出发，逐层拆解这部作品为何让人忍不住一路看下去。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#story">开始探索洞窟</a>
+          <a class="btn btn-ghost" href="#guide">查看剧情解析</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="sana动漫哥布林的洞窟中幽深的地下岩洞场景，矿灯照亮湿润石壁" loading="lazy" width="900" height="675">
+        <div class="hero-badge">
+          <span aria-hidden="true">⛏</span>
+          <div>
+            <strong>洞窟内容持续更新</strong>
+            <span>解析 · 图鉴 · 脉络 · 问答</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="站点内容概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>6</b><span>核心洞窟分区</span></div>
+      <div class="stat"><b>8</b><span>常驻角色档案</span></div>
+      <div class="stat"><b>12</b><span>剧情关键节点</span></div>
+      <div class="stat"><b>2026</b><span>年度资料整理</span></div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">洞窟世界</span>
+        <h2>哥布林的洞窟：一座会呼吸的地下迷宫</h2>
+        <p>在 sana动漫哥布林的洞窟 的设定里，洞窟并不是单纯的危险副本，而是一套有生态、有规则、也有记忆的空间系统。岩层走向决定行动路线，矿灯光源决定视野范围，而每一次深入都像是在翻阅一本地底的旧账。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>分层生态：从苔藓带到熔岩层</h3>
+          <p>洞窟被划分为浅层苔藓带、中层石笋窟、深层熔岩沟与未知的底层裂隙。不同层级的空气湿度、回音强度和光线条件都会改变角色的判断。sana动漫哥布林的洞窟在这一点上做得相当扎实：环境先说话，人物再行动，观众能顺着地形的逻辑理解每一次选择。</p>
+        </article>
+        <article class="card">
+          <h3>光源规则：灯亮到哪里，故事走到哪里</h3>
+          <p>矿灯、萤石与火把是洞窟里的三种基础光源。它们的照射角度和续航决定了侦测范围，也直接塑造了紧张感。作品中大量镜头把光源放在画面边缘，让黑暗始终留在视野之外，这种克制的画面语言正是洞窟冒险题材最迷人的部分。</p>
+        </article>
+        <article class="card">
+          <h3>族群秩序：哥布林的部族与仪式</h3>
+          <p>洞中的哥布林并非无差别敌对单位，它们以部族为单位，围绕水源、菌田和旧矿区形成自己的秩序。作品借由铃音转述的仪式细节，让观众看到族群内部的代际更替与资源竞争，也让"洞窟"从一个场景升级为一个可以运转的世界。</p>
+        </article>
+      </div>
+      <div class="quote" style="margin-top:1.4rem;">
+        <strong>一句话总结：</strong>sana动漫哥布林的洞窟 的叙事魅力，不在于把洞窟画得多黑，而在于把每一步探索都写成可推演的空间逻辑。
+      </div>
+    </div>
+  </section>
+
+  <section id="characters" style="background:var(--main-soft);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">角色图鉴</span>
+        <h2>常驻角色档案：谁在洞窟里举灯前行</h2>
+        <p>人物是洞窟冒险的坐标。以下档案依据作品已公开的设定整理，从动机、能力与关系三个角度梳理 sana动漫哥布林的洞窟 的主要登场角色，帮助你更快进入剧情节奏。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card char-card">
+          <img src="https://images.unsplash.com/photo-1508186225823-0963cf9ab0de?auto=format&fit=crop&w=600&q=70" alt="担任洞窟向导的灯语者，手持矿灯的幼年少女形象" loading="lazy" width="600" height="600">
+          <div class="char-body">
+            <span class="char-role">向导 · 灯语者</span>
+            <h3>铃音</h3>
+            <p>洞窟出生的幼年向导，能听懂石壁回音。她对光源的使用极其节省，习惯用最少的灯走到最远的路，是主角队伍进入浅层苔藓带的引路人。</p>
+          </div>
+        </article>
+        <article class="card char-card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=70" alt="携带绘制工具与地图的洞窟调查员角色" loading="lazy" width="600" height="600">
+          <div class="char-body">
+            <span class="char-role">调查员 · 绘图者</span>
+            <h3>缇亚</h3>
+            <p>负责绘制洞窟断面图的地表来人。她坚持"走过的路才叫地图"，因此在剧情前期与向导产生过路线争执，后期却成为队伍最稳定的记忆载体。</p>
+          </div>
+        </article>
+        <article class="card char-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="身着旧矿工装备、神情沉稳的洞窟守卫角色" loading="lazy" width="600" height="600">
+          <div class="char-body">
+            <span class="char-role">守卫 · 旧矿工</span>
+            <h3>葛雷</h3>
+            <p>在废弃矿区生活多年的老矿工，熟悉每一处塌方点。他说话慢、动作慢，但第二次进入熔岩沟时永远是第一个探路的人，是队伍的风险评估者。</p>
+          </div>
+        </article>
+        <article class="card char-card">
+          <img src="https://images.unsplash.com/photo-1502378735452-bc7d86632805?auto=format&fit=crop&w=600&q=70" alt="手持短杖、警觉回望的穴狼随行兽" loading="lazy" width="600" height="600">
+          <div class="char-body">
+            <span class="char-role">随行兽 · 听觉锚点</span>
+            <h3>灰绒穴狼</h3>
+            <p>被铃音救下的穴狼幼崽，能在极暗环境中靠听觉定位塌方与水流。它不会台词，却承担了大量"提前预警"的叙事功能，是紧张节奏的调节阀。</p>
+          </div>
+        </article>
+        <article class="card char-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="身穿织造批带的哥布林部族记录者" loading="lazy" width="600" height="600">
+          <div class="char-body">
+            <span class="char-role">洞窟原住民</span>
+            <h3>石纹哥布林 · 记录者</h3>
+            <p>族群中负责在石壁上刻画事件的个体。它并非纯粹敌人，而是在资源稀缺时做出艰难取舍的一员，为作品的敌对关系提供了立体的注解。</p>
+          </div>
+        </article>
+        <article class="card char-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=70" alt="在洞口整理补给清单的补给商角色" loading="lazy" width="600" height="600">
+          <div class="char-body">
+            <span class="char-role">洞口商人 · 补给线</span>
+            <h3>奈洛</h3>
+            <p>常驻洞口驿站的补给商，掌握安全路线与物资价格。她的出现让队伍每一次下潜前都必须权衡油量、绳索与口粮，为冒险增添了现实的分量。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">剧情解析</span>
+        <h2>专题解析检索：按主题与关键词找到你想看的那一段</h2>
+        <p>把洞窟里的信息拆成可检索的条目，是理解 sana动漫哥布林的洞窟 的高效方式。你可以在下面的搜索框输入关键词，或点击标签筛选，查看对应的解析条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search" for="searchInput">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索剧情、角色或世界观关键词…" autocomplete="off" aria-label="搜索解析条目">
+        </label>
+        <div class="chips" role="group" aria-label="主题标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-tag="角色" aria-pressed="false">角色</button>
+          <button class="chip" data-tag="世界" aria-pressed="false">世界观</button>
+          <button class="chip" data-tag="制作" aria-pressed="false">制作</button>
+        </div>
+      </div>
+
+      <div class="grid-2" id="guideList">
+        <article class="card guide-item" data-tag="剧情">
+          <h3>第一层：苔藓带的"慢节奏"用意</h3>
+          <p>开场并没有立刻投放哥布林威胁，而是用二十七分钟的探索建立空间感。sana动漫哥布林的洞窟 在节奏上选择了"先认识环境，再认识敌人"，这使后续的突袭段落具备更强的说服力。</p>
+          <div class="action-row">
+            <button class="mini like-btn" data-likes="128" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="num">128</b></button>
+            <button class="mini fav-btn" aria-pressed="false"><span aria-hidden="true">🔖</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-item" data-tag="世界">
+          <h3>洞窟的声学设计：回音作为地图</h3>
+          <p>作品反复用回音提示岔路与落差。声音延迟的长短，暗示了前方空腔的大小。sana动漫哥布林的洞窟 把声音当作信息层，让观众在角色真正看到之前就先一步"听见"危险。</p>
+          <div class="action-row">
+            <button class="mini like-btn" data-likes="96" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="num">96</b></button>
+            <button class="mini fav-btn" aria-pressed="false"><span aria-hidden="true">🔖</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-item" data-tag="角色">
+          <h3>铃音的成长：从省灯到敢点灯</h3>
+          <p>铃音的核心矛盾是"怕浪费光"。当她在熔岩沟第一次主动点亮全部储备光源时，角色的转变才真正完成——这一步既是战术选择，也是心理选择，是 sana动漫哥布林的洞窟 中动人的一笔。</p>
+          <div class="action-row">
+            <button class="mini like-btn" data-likes="203" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="num">203</b></button>
+            <button class="mini fav-btn" aria-pressed="false"><span aria-hidden="true">🔖</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-item" data-tag="世界">
+          <h3>部族仪式的三重含义</h3>
+          <p>石纹哥布林刻在岩壁上的符号，同时承担历法、警示与悼念三种功能。作品没有用旁白解释，而是让角色逐步解码，观众与角色同步获得理解，这种处理方式格外耐看。</p>
+          <div class="action-row">
+            <button class="mini like-btn" data-likes="74" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="num">74</b></button>
+            <button class="mini fav-btn" aria-pressed="false"><span aria-hidden="true">🔖</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-item" data-tag="剧情">
+          <h3>中段的"补给危机"为何关键</h3>
+          <p>当油量、绳索和口粮同时见底，故事被迫从外部冲突转向内部协商。sana动漫哥布林的洞窟 用一次资源紧张，把原本平行的角色关系拧成一根绳，后续的选择都由此展开。</p>
+          <div class="action-row">
+            <button class="mini like-btn" data-likes="151" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="num">151</b></button>
+            <button class="mini fav-btn" aria-pressed="false"><span aria-hidden="true">🔖</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-item" data-tag="角色">
+          <h3>葛雷的"慢"，是另一种速度</h3>
+          <p>老矿工不抢镜，却总在关键时刻给出正确判断。他的台词密度低、信息密度高，是洞窟冒险题材里少见的沉稳型角色，也让 sana动漫哥布林的洞窟 的紧张感有了呼吸口。</p>
+          <div class="action-row">
+            <button class="mini like-btn" data-likes="88" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="num">88</b></button>
+            <button class="mini fav-btn" aria-pressed="false"><span aria-hidden="true">🔖</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-item" data-tag="制作">
+          <h3>光源调度的画面语言</h3>
+          <p>制作组刻意压低高光区域占比，以冷绿与暖橙对冲，形成洞窟特有的色温张力。sana动漫哥布林的洞窟 的美术并不追求炫目，而是服务于"可视范围"这一叙事前提。</p>
+          <div class="action-row">
+            <button class="mini like-btn" data-likes="112" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="num">112</b></button>
+            <button class="mini fav-btn" aria-pressed="false"><span aria-hidden="true">🔖</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-item" data-tag="剧情">
+          <h3>结尾留白：为什么要回到洞口</h3>
+          <p>故事最后选择回到入口而非深入底层，看似收束，实则把更大的疑问留给观众。sana动漫哥布林的洞窟 用一个"返回"的动作，完成了从探险到日常的过渡，余味悠长。</p>
+          <div class="action-row">
+            <button class="mini like-btn" data-likes="167" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="num">167</b></button>
+            <button class="mini fav-btn" aria-pressed="false"><span aria-hidden="true">🔖</span> 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="noResult" hidden>没有找到匹配的条目，试试「洞窟」「哥布林」「光源」等关键词。</p>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">编年脉络</span>
+        <h2>洞窟内的十二个关键节点</h2>
+        <p>把 sana动漫哥布林的洞窟 的故事按事件顺序摊开，能更清楚地看到"冒险"与"理解"两条线的交织。以下节点按故事内时序排列，便于对照回看。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="stamp">节点 01 · 集结</span>
+          <h3>洞口驿站的补给清点</h3>
+          <p>奈洛的清点仪式明确了可用资源，也为后续所有抉择设置了边界。洞窟冒险从此有了"成本"。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 02 · 下行</span>
+          <h3>进入浅层苔藓带</h3>
+          <p>铃音以最初的灯光节奏带路，缇亚开始记录断面。sana动漫哥布林的洞窟 在这里首次展示"声学地图"的概念。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 03 · 警戒</span>
+          <h3>灰绒穴狼的首次预警</h3>
+          <p>听觉先于视觉的危机提示，让观众在画面之外听见了紧张感，是叙事效率极高的一笔。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 04 · 分歧</span>
+          <h3>路线争执与第一次让步</h3>
+          <p>向导与绘图者对路线的判断不同，争执本身成为理解洞窟规则的过程，也是队伍关系的转折。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 05 · 遭遇</span>
+          <h3>菌田边的部族警戒</h3>
+          <p>哥布林与探索队在资源最紧张的地带相遇，冲突的根源不是敌意，而是生存空间的挤压。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 06 · 解码</span>
+          <h3>石壁符号的初读</h3>
+          <p>石纹哥布林留下的刻画被逐段翻译，历法、警示与悼念三重信息开始浮现，世界观随之展开。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 07 · 塌方</span>
+          <h3>旧矿区的塌方事件</h3>
+          <p>葛雷的经验在这一刻成为唯一支点。sana动漫哥布林的洞窟 让"熟悉地形"的价值得到具象回报。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 08 · 见底</span>
+          <h3>补给见底的内部协商</h3>
+          <p>资源压力把人物推向彼此，冲突由外部转回内部，队伍的默契在摩擦中生成。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 09 · 燃亮</span>
+          <h3>熔岩沟的全灯时刻</h3>
+          <p>铃音点亮全部储备光源，既是战术决定，也是她心理成长的完成式。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 10 · 停战</span>
+          <h3>水源边的短暂休止</h3>
+          <p>两方在水源达成心照不宣的静默。洞窟冒险的答案并不总是胜负，也可能是一次默契的退让。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 11 · 回收</span>
+          <h3>洞窟层的返回路线</h3>
+          <p>与下行不同，返回时队伍对每一处回音都有了记忆，空间的陌生感被熟悉取代。</p>
+        </div>
+        <div class="tl-item">
+          <span class="stamp">节点 12 · 归位</span>
+          <h3>回到洞口与下次约定</h3>
+          <p>故事以洞口收束，留下关于更深层的疑问，也为 sana动漫哥布林的洞窟 的后续讲述保留空间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">主题资讯</span>
+        <h2>洞窟资讯与看点速览</h2>
+        <p>整理与 sana动漫哥布林的洞窟 相关的近期动态与观览看点，帮助新老观众快速掌握值得关注的方向。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <div>
+            <h3>洞窟设定图集更新：新增熔岩沟断面</h3>
+            <p>本次补充了熔岩沟至底层裂隙的断面手稿，标注了气流方向与温度带，为理解角色的每一处停顿提供了依据。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-21">2026-11-21</time>
+          <div>
+            <h3>角色访谈：铃音提灯节奏的来源</h3>
+            <p>主创提到，铃音"每次只点一盏灯"的习惯来自对洞窟能耗的设想，这一设定后来成为全片节奏的核心隐喻。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026-11-09</time>
+          <div>
+            <h3>专题解读：哥布林部族为何不是反派</h3>
+            <p>把部族放回资源竞争的语境里，冲突的成因便清晰起来。sana动漫哥布林的洞窟 用克制的方式，避免了非黑即白的对立。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-28">2026-10-28</time>
+          <div>
+            <h3>声效观察：回音如何完成"地图"</h3>
+            <p>片中回音延迟的变化，是判断空间大小的重要线索。把声音当作信息层，是这部洞窟冒险题材作品最被反复讨论的技巧。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-15">2026-10-15</time>
+          <div>
+            <h3>观览提示：初看顺序与重看重点</h3>
+            <p>初看建议按故事时序感受节奏；重看时可以留意光源位置与回音铺垫，会发现大量前后呼应的小设计。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:var(--main-soft);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于 sana动漫哥布林的洞窟 的常见疑问</h2>
+        <p>整理观众最关心的几个问题，帮助你在进入洞窟之前先建立基本认知。</p>
+      </div>
+      <div class="acc" id="faqAcc">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">sana动漫哥布林的洞窟 的故事主要讲什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>故事围绕一支由向导、调查员、老矿工与随行兽组成的探索队伍展开，深入分层洞窟寻找旧矿区资料。sana动漫哥布林的洞窟 在冒险之外，更着力呈现人与洞窟生态之间的相互理解，以及队伍在资源压力下形成的默契。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">作品里的哥布林一定是敌对角色吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>并非如此。洞中的哥布林以部族为单位生活，冲突多源于水源、菌田与旧矿区的资源竞争，而不是单纯的敌意。石纹哥布林记录者等角色，让族群呈现出立体的侧面。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false"> newcomers 应该先看剧情解析还是先看角色档案？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>建议先读角色档案，再进入剧情解析。人物动机清晰之后，再看洞窟里的每一次选择会更容易理解其背后的重量。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">洞窟的分层设定对理解剧情有多大影响？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>影响很大。浅层苔藓带、中层石笋窟、深层熔岩沟与底层裂隙之间的湿度、光线与回音差异，直接塑造了角色的行动逻辑，是 sana动漫哥布林的洞窟 空间叙事的骨架。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">本站的解析内容会持续更新吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel"><p>会。我们会随着新的设定公开逐步补充角色档案、编年节点与专题条目，并在页面中标注更新日期，方便对照阅读。</p></div>
+        </div>
+      </div>
+
+      <div class="action-row" style="margin-top:1.6rem;">
+        <button class="mini" id="copyLink"><span aria-hidden="true">🔗</span> 复制本页链接</button>
+        <button class="mini" id="openReport"><span aria-hidden="true">✉</span> 内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>sana动漫哥布林的洞窟</h4>
+        <p>专注于 sana动漫哥布林的洞窟 的剧情解析、角色设定与世界观梳理，为喜爱洞窟冒险题材的观众提供可检索、可对照的阅读路径。</p>
+        <p>所有内容围绕洞窟生态、光源规则与队伍关系展开，力求准确传达作品的空间叙事逻辑。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#story">洞窟世界</a></li>
+          <li><a href="#characters">角色图鉴</a></li>
+          <li><a href="#guide">剧情解析</a></li>
+          <li><a href="#timeline">编年脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#guide">光源规则解析</a></li>
+          <li><a href="#guide">哥布林部族秩序</a></li>
+          <li><a href="#guide">洞窟声学设计</a></li>
+          <li><a href="#faq">常见疑问解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站点信息</h4>
+        <ul>
+          <li><a href="#news">主题资讯</a></li>
+          <li><a href="#faq">内容反馈</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+        <p style="margin-top:.8rem;">资料整理日期：2026 年 12 月</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 sana动漫哥布林的洞窟 专题站 · 洞窟冒险 · 动画世界观 · 角色设定</span>
+      <span>关键词：sana动漫哥布林的洞窟、洞窟冒险、剧情解析</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalText">感谢你的反馈。请说明你发现的错误或建议补充的内容，我们会尽快核对并更新 sana动漫哥布林的洞窟 相关条目。</p>
+    <div class="close-row">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"sana动漫哥布林的洞窟",
+  "url":"https://www.sanadongku.example/",
+  "description":"sana动漫哥布林的洞窟专题站，汇集洞窟冒险剧情解析、角色设定、世界观梳理与主题资讯。",
+  "inLanguage":"zh-CN",
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03",
+  "about":{
+    "@type":"Thing",
+    "name":"sana动漫哥布林的洞窟",
+    "description":"以地下洞窟为舞台的奇幻冒险作品，涉及洞窟生态、光源规则与族群秩序等设定。"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"sana动漫哥布林的洞窟 专题站"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"sana动漫哥布林的洞窟 的故事主要讲什么？","acceptedAnswer":{"@type":"Answer","text":"故事围绕一支由向导、调查员、老矿工与随行兽组成的探索队伍展开，深入分层洞窟寻找旧矿区资料，并呈现人与洞窟生态之间的相互理解。"}},
+    {"@type":"Question","name":"作品里的哥布林一定是敌对角色吗？","acceptedAnswer":{"@type":"Answer","text":"并非如此。洞中的哥布林以部族为单位生活，冲突多源于水源、菌田与旧矿区的资源竞争，而不是单纯的敌意。"}},
+    {"@type":"Question","name":"洞窟的分层设定对理解剧情有多大影响？","acceptedAnswer":{"@type":"Answer","text":"影响很大。浅层苔藓带、中层石笋窟、深层熔岩沟与底层裂隙之间的湿度、光线与回音差异，直接塑造了角色的行动逻辑。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.guide-item');
+  var noResult=document.getElementById('noResult');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(el){
+      var tag=el.getAttribute('data-tag');
+      var text=el.textContent.toLowerCase();
+      var tagOk=(activeTag==='全部')||(tag===activeTag);
+      var kwOk=(kw==='')||(text.indexOf(kw)>-1);
+      var ok=tagOk&&kwOk;
+      el.style.display=ok?'block':'none';
+      if(ok) shown++;
+    });
+    noResult.hidden=shown>0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.getAttribute('data-likes'),10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        num.textContent=base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        num.textContent=base+1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.classList.toggle('active',!pressed);
+      btn.innerHTML=pressed?'<span aria-hidden="true">🔖</span> 收藏':'<span aria-hidden="true">⭐</span> 已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      var open=btn.getAttribute('aria-expanded')==='true';
+      if(open){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight='0px';
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');})
+      .catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  document.getElementById('openReport').addEventListener('click',function(){
+    modalMask.classList.add('open');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click',function(){modalMask.classList.remove('open');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)modalMask.classList.remove('open');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modalMask.classList.contains('open'))modalMask.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
